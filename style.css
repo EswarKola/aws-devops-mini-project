@@ -1,0 +1,35 @@
+body {
+    background-color: #eaf2f8;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.container {
+    background-color: white;
+    width: 65%;
+    margin: 100px auto;
+    padding: 40px;
+    border-radius: 15px;
+}
+
+h1 {
+    color: #1565c0;
+}
+
+h2 {
+    color: #333333;
+}
+
+h3 {
+    color: #1976d2;
+}
+
+ul {
+    display: inline-block;
+    text-align: left;
+}
+
+.footer {
+    color: green;
+    font-weight: bold;
+}
